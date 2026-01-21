@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 body {
-  background: url("landscape.jpg") no-repeat fixed;
+  background: url("/landscape.jpg") no-repeat fixed;
   background-size: cover;
   color: white;
 }
 
 @media screen and (orientation: portrait) {
   body {
-    background: url("portriat.jpg") no-repeat fixed;
+    background: url("/portriat.jpg") no-repeat fixed;
     background-size: cover;
   }
 }
 @media screen and (orientation: landscape) {
   body {
-    background: url("landscape.jpg") no-repeat fixed;
+    background: url("/landscape.jpg") no-repeat fixed;
     background-size: cover;
   }
 }
